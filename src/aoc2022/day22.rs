@@ -1,9 +1,9 @@
 use crate::common::day::{Day, Question};
 use itertools::Itertools;
 
-pub struct Solution;
+pub struct Day22;
 
-impl Day for Solution {
+impl Day for Day22 {
     fn question(&self, input: &str, question: Question) {
         todo!()
     }
