@@ -9,9 +9,9 @@ use std::str::{FromStr, Split};
 type Value = i128;
 
 type MonkeyMap = HashMap<String, Monkey>;
-pub struct Day21;
+pub struct Solution;
 
-impl Day for Day21 {
+impl Day for Solution {
     fn question(&self, input: &str, question: Question) {
         let mut monkeys: MonkeyMap = input
             .lines()
