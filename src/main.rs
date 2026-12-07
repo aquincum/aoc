@@ -43,6 +43,9 @@ const DAYS_2026: phf::Map<u8, &'static dyn Day> = phf_map! {
     3u8 => &aoc2026::day3::Day3 {},
     4u8 => &aoc2026::day4::Day4 {},
     5u8 => &aoc2026::day5::Day5 {},
+    6u8 => &aoc2026::day6::Day6 {},
+    7u8 => &aoc2026::day7::Day7 {},
+    77u8 => &aoc2026::day7_claude::Day7Claude {},
 };
 
 const DAYS_2025: phf::Map<u8, &'static dyn Day> = phf_map! {
